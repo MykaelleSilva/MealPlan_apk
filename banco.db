@@ -1,0 +1,23 @@
+import sqlite3
+
+# Conecta ou cria o banco
+conn = sqlite3.connect('banco.db')
+cursor = conn.cursor()
+
+# Cria a tabela de favoritos
+cursor.execute('''
+CREATE TABLE favoritos (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    nome TEXT NOT NULL,
+    descricao TEXT,
+    tempo TEXT,
+    imagem TEXT
+)
+''')
+
+# Insere dados iniciais
+cursor.execute("INSERT INTO favoritos (nome, descricao, tempo, imagem) VALUES (?, ?, ?, ?)",
+               ("Frango grelhado com legumes", "Opção leve e rica em proteínas, ideal para o almoço.", "20 - 30 min", "baixados.jpg"))
+
+conn.commit()
+conn.close()

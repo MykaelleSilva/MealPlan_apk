@@ -1,0 +1,145 @@
+/*
+ * 1. Estilos Base e Centralização da Simulação
+ */
+body,
+html {
+  margin: 0;
+  padding: 0;
+  background-color: #222; /* Fundo escuro fora do telefone */
+  height: 100vh;
+  display: flex; /* Para centralizar o telefone-frame na tela do seu PC */
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+/*
+ * 2. O Quadro (Frame) do Telefone
+ */
+.telefone-frame {
+  /* Define as dimensões de um telefone típico */
+  width: 375px;
+  height: 667px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0);
+  overflow: hidden;
+}
+
+/*
+ * 3. Container Interno (Sua Tela Principal)
+ */
+.container-interno {
+  height: 100%;
+  width: 100%;
+
+  /* Centraliza o texto 'MealPlan' */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Define a imagem de fundo */
+  background-image: url("image/marmitas.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Necessário para posicionar o overlay sobre a imagem */
+  position: relative;
+}
+
+/*
+ * 4. Estilos do Título
+ */
+.titulo {
+  font-size: 20px;
+  margin-top: 20px;
+  font-weight: bold;
+  text-align: center;
+  z-index: 2; /* Fica por cima do overlay */
+  color: white; /* Cor branca */
+  /* Removido o text-shadow */
+
+/* Login */
+.login {
+  background-color: #1e3d2f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box {
+  background-color: #2e5d47;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  color: white;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4caf50;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.social-login button {
+  margin-top: 10px;
+  background-color: #3b5998;
+  color: white;
+  width: 100%;
+  padding: 10px;
+  border: none;
+}
+
+/* Dashboard */
+.dashboard header {
+  background-color: #dff0d8;
+  padding: 20px;
+  text-align: center;
+}
+
+.filters button {
+  margin: 5px;
+  padding: 8px 12px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.meals {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  gap: 20px;
+  justify-content: center;
+}
+
+.meal-card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 200px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.meal-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.meal-card .info {
+  padding: 10px;
+  text-align: center;
+}
+}
